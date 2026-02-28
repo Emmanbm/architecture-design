@@ -32,7 +32,7 @@ const Footer = () => {
         <Grid container spacing={4}>
           <Grid size={{ xs: 12, md: 4 }}>
             <Typography variant='h6' gutterBottom>
-              Studio d'Intérieur
+              Architecture Online
             </Typography>
             <Typography variant='body2' sx={{ mb: 2 }}>
               Créer des espaces uniques qui reflètent votre personnalité et
@@ -92,17 +92,15 @@ const Footer = () => {
             <Box sx={{ display: "flex", flexDirection: "column", gap: 1 }}>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
                 <Email fontSize='small' />
-                <Typography variant='body2'>
-                  contact@studio-interieur.fr
-                </Typography>
+                <Typography variant='body2'>architecte@netc.fr</Typography>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
                 <Phone fontSize='small' />
-                <Typography variant='body2'>+33 1 23 45 67 89</Typography>
+                <Typography variant='body2'>+33 6 12 59 06 25</Typography>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
                 <LocationOn fontSize='small' />
-                <Typography variant='body2'>Paris, France</Typography>
+                <Typography variant='body2'>Nice, France</Typography>
               </Box>
             </Box>
           </Grid>
@@ -115,7 +113,7 @@ const Footer = () => {
             textAlign: "center",
           }}>
           <Typography variant='body2'>
-            © {new Date().getFullYear()} Studio d'Intérieur. Tous droits
+            © {new Date().getFullYear()} Architecture Online. Tous droits
             réservés.
           </Typography>
         </Box>

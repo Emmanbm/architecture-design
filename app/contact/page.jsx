@@ -82,9 +82,9 @@ const Contact = () => {
                     Adresse
                   </Typography>
                   <Typography variant='body2' color='text.secondary'>
-                    123 Avenue des Champs-Élysées
+                    23, Rue du Docteur Leray
                     <br />
-                    75008 Paris, France
+                    75013 Paris, France
                   </Typography>
                 </Box>
               </Box>
@@ -105,7 +105,7 @@ const Contact = () => {
                     Téléphone
                   </Typography>
                   <Typography variant='body2' color='text.secondary'>
-                    +33 1 23 45 67 89
+                    +33 6 12 59 06 25
                     <br />
                     Lun - Ven: 9h00 - 18h00
                   </Typography>
@@ -128,9 +128,9 @@ const Contact = () => {
                     Email
                   </Typography>
                   <Typography variant='body2' color='text.secondary'>
-                    contact@studio-interieur.fr
-                    <br />
-                    info@studio-interieur.fr
+                    architecte@netc.fr
+                    {/* <br />
+                    info@studio-interieur.fr */}
                   </Typography>
                 </Box>
               </Box>

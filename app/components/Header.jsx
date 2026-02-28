@@ -55,7 +55,7 @@ const Header = () => {
               color: "inherit",
               fontWeight: 600,
             }}>
-            Studio d'Intérieur
+            Architecture Online
           </Typography>
           {isMobile ? (
             <IconButton
@@ -97,7 +97,7 @@ const Header = () => {
         }}>
         <Box onClick={handleDrawerToggle} sx={{ textAlign: "center" }}>
           <Typography variant='h6' sx={{ my: 2 }}>
-            Studio d'Intérieur
+            Architecture Online
           </Typography>
           <List>
             {navItems.map((item) => (
