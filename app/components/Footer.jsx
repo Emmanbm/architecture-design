@@ -15,8 +15,10 @@ import {
   Email,
   Phone,
   LocationOn,
+  X as Twitter,
 } from "@mui/icons-material";
 import Link from "next/link";
+import { contacts } from "../data/contactData";
 
 const Footer = () => {
   return (
@@ -32,7 +34,7 @@ const Footer = () => {
         <Grid container spacing={4}>
           <Grid size={{ xs: 12, md: 4 }}>
             <Typography variant='h6' gutterBottom>
-              Architecture Online
+              Architecture&Design
             </Typography>
             <Typography variant='body2' sx={{ mb: 2 }}>
               Créer des espaces uniques qui reflètent votre personnalité et
@@ -47,6 +49,9 @@ const Footer = () => {
               </IconButton>
               <IconButton color='inherit' size='small'>
                 <LinkedIn />
+              </IconButton>
+              <IconButton color='inherit' size='small'>
+                <Twitter />
               </IconButton>
             </Box>
           </Grid>
@@ -95,15 +100,29 @@ const Footer = () => {
                 <Typography variant='body2'>architecte@netc.fr</Typography>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
+                <Email fontSize='small' />
+                <Typography variant='body2'>
+                  contact@architecture-design.archi
+                </Typography>
+              </Box>
+              <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
                 <Phone fontSize='small' />
                 <Typography variant='body2'>+33 6 12 59 06 25</Typography>
               </Box>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
                 <LocationOn fontSize='small' />
-                <Typography variant='body2'>Nice, France</Typography>
+                <Typography variant='body2'>
+                  Route de l'Armée des Alpes Sainte-Agnès 06500, France
+                </Typography>
               </Box>
             </Box>
           </Grid>
+          {/* {contacts.map((contact) => (
+            <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
+              <Email fontSize='small' />
+              <Typography variant='body2'>architecte@netc.fr</Typography>
+            </Box>
+          ))} */}
         </Grid>
         <Box
           sx={{
@@ -113,7 +132,7 @@ const Footer = () => {
             textAlign: "center",
           }}>
           <Typography variant='body2'>
-            © {new Date().getFullYear()} Architecture Online. Tous droits
+            © {new Date().getFullYear()} Architecture&Design. Tous droits
             réservés.
           </Typography>
         </Box>

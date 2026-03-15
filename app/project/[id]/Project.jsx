@@ -23,7 +23,7 @@ import { redirect } from "next/navigation";
 import Link from "next/link";
 
 const Project = ({ projectId }) => {
-  const project = projects.find((p) => p.id === Number(projectId));
+  const project = projects.find((p) => p.id === projectId);
   if (!project) redirect("/projects");
 
   return (

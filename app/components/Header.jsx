@@ -55,7 +55,7 @@ const Header = () => {
               color: "inherit",
               fontWeight: 600,
             }}>
-            Architecture Online
+            Architecture&Design
           </Typography>
           {isMobile ? (
             <IconButton

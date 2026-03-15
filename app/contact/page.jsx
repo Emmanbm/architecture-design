@@ -82,9 +82,9 @@ const Contact = () => {
                     Adresse
                   </Typography>
                   <Typography variant='body2' color='text.secondary'>
-                    23, Rue du Docteur Leray
+                    Route de l'Armée des Alpes
                     <br />
-                    75013 Paris, France
+                    06500 Sainte-Agnès, France
                   </Typography>
                 </Box>
               </Box>
@@ -129,8 +129,8 @@ const Contact = () => {
                   </Typography>
                   <Typography variant='body2' color='text.secondary'>
                     architecte@netc.fr
-                    {/* <br />
-                    info@studio-interieur.fr */}
+                    <br />
+                    contact@architecture-design.archi
                   </Typography>
                 </Box>
               </Box>

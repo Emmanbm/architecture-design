@@ -20,14 +20,35 @@ import Link from "next/link";
 
 const Projects = () => {
   const [selectedCategory, setSelectedCategory] = useState("Tous");
+  const [selectedStyle, setSelectedStyle] = useState("Tous");
   const categories = [
     "Tous",
     ...Array.from(new Set(projects.map((p) => p.category))),
   ];
+  const styles = [
+    "Tous",
+    ...Array.from(new Set(projects.map((p) => p.style))).sort((a, b) =>
+      a > b ? 1 : -1,
+    ),
+  ];
+  // const filteredProjects =
+  //   selectedCategory === "Tous"
+  //     ? projects
+  //     : projects.filter((p) => p.category === selectedCategory);
+
   const filteredProjects =
-    selectedCategory === "Tous"
+    selectedStyle === "Tous"
       ? projects
-      : projects.filter((p) => p.category === selectedCategory);
+      : projects.filter((p) => p.style === selectedStyle);
+
+  const handleChangeCategory = (category) => {
+    setSelectedCategory(category);
+    setSelectedStyle("Tous");
+  };
+  const handleChangeStyle = (style) => {
+    setSelectedStyle(style);
+    setSelectedCategory("Tous");
+  };
 
   return (
     <Box sx={{ py: 8 }}>
@@ -37,10 +58,10 @@ const Projects = () => {
             Nos Projets
           </Typography>
           <Typography>
-            Découvrez notre portfolio de réalisations d'architecture d'intérieur
+            Découvrez notre portfolio de réalisations d'architecture
           </Typography>
 
-          <Stack
+          {/* <Stack
             direction='row'
             spacing={1}
             justifyContent='center'
@@ -50,8 +71,24 @@ const Projects = () => {
               <Chip
                 key={category}
                 label={category}
-                onClick={() => setSelectedCategory(category)}
+                onClick={() => handleChangeCategory(category)}
                 color={selectedCategory === category ? "primary" : "default"}
+                sx={{ cursor: "pointer", transition: "all 0.3s" }}
+              />
+            ))}
+          </Stack> */}
+          <Stack
+            direction='row'
+            spacing={1}
+            justifyContent='center'
+            flexWrap='wrap'
+            sx={{ gap: 1 }}>
+            {styles.map((style) => (
+              <Chip
+                key={style}
+                label={style}
+                onClick={() => handleChangeStyle(style)}
+                color={selectedStyle === style ? "primary" : "default"}
                 sx={{ cursor: "pointer", transition: "all 0.3s" }}
               />
             ))}
@@ -81,7 +118,7 @@ const Projects = () => {
                 <CardContent sx={{ flexGrow: 1 }}>
                   <Box sx={{ mb: 2 }}>
                     <Chip
-                      label={project.category}
+                      label={project.style}
                       size='small'
                       color='primary'
                       variant='outlined'

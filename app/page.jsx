@@ -28,6 +28,7 @@ const Home = () => {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
+          // backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1603781687539-fe2ff26613d1?q=80&w=1107&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')`,
           backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1747992021633-762a63985d01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGRlc2lnbmVyJTIwd29ya3NwYWNlfGVufDF8fHx8MTc2OTg2OTU2OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral')`,
           backgroundSize: "cover",
           backgroundPosition: "center",
@@ -43,7 +44,7 @@ const Home = () => {
               fontWeight: 700,
               fontSize: { xs: "2.5rem", md: "3.5rem" },
             }}>
-            Créons votre espace idéal
+            Imaginons l'espace dont vous rêvez
           </Typography>
           <Typography
             variant='h5'
@@ -51,7 +52,7 @@ const Home = () => {
               mb: 4,
               fontSize: { xs: "1.2rem", md: "1.5rem" },
             }}>
-            Architecture d'intérieur sur mesure pour sublimer votre quotidien
+            Une architecture contemporaine, pensée pour vous
           </Typography>
           <Box
             sx={{
@@ -105,7 +106,7 @@ const Home = () => {
         </Typography>
         <Grid container spacing={4}>
           {services.map((service) => (
-            <Grid size={{ xs: 12, sm: 6, md: 3 }} key={service.id}>
+            <Grid size={{ xs: 12, sm: 6, md: 4 }} key={service.id}>
               <Box sx={{ textAlign: "center" }}>
                 <Box
                   sx={{

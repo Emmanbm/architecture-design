@@ -29,4 +29,14 @@ export const services: Service[] = [
     description:
       "Coordination des artisans et supervision des travaux jusqu'à la livraison finale.",
   },
+  {
+    id: 4,
+    title: "Bureau d'étude en rénovation énergétique",
+    description: "-",
+  },
+  {
+    id: 5,
+    title: "Développement durable",
+    description: "-",
+  },
 ];

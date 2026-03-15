@@ -1,3 +1,5 @@
+import uuid from "react-uuid";
+
 export interface Contact {
   id: string;
   //   name: string;
@@ -7,7 +9,8 @@ export interface Contact {
 }
 
 export const contacts: Contact[] = [
-  { id: "1", label: "Email", value: "architecte@netc.fr" },
-  { id: "2", label: "City", value: "Nice, France" },
-  { id: "3", label: "Phone", value: "+33 6 12 59 06 25" },
+  { id: uuid(), label: "Email", value: "architecte@netc.fr" },
+  { id: uuid(), label: "Email", value: "contact@architecture-design.archi" },
+  { id: uuid(), label: "City", value: "Nice, France" },
+  { id: uuid(), label: "Phone", value: "+33 6 12 59 06 25" },
 ];
